@@ -6,7 +6,7 @@ import java.sql.SQLException;
 
 public class DBConnection {
     private static final String URL = "jdbc:sqlserver://localhost:1433;"
-           + "databaseName=QLDiem_PhamDucTrong;"
+           + "databaseName=QLDiem_TranQuocviet;"
            + "encrypt=true;"
            + "trustServerCertificate=true";
     private static final String USER = "viethentai";
